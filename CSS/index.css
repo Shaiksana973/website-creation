@@ -1,0 +1,147 @@
+.backgroundimage {
+ background-image: linear-gradient(rgba(21, 21, 199, 0.373),rgba(7, 7, 133, 0.449)),url(../IMAGE/group-positive-friends-sitting-bench-smiling_922936-54908.jpg.jpeg);
+ background-size: cover;
+ background-position: center;
+ height: 400px;
+}
+.text-primary-emphasis{
+    font-weight: bolder;
+}
+.signbtn{
+    background-color: aqua;
+}
+.input-group{
+    width: 50% !important;
+   padding-top: 20px;
+   margin: auto;
+}
+.fw-medium{
+    border-radius: 0;
+}
+#button-addon2{
+    background-color: aqua !important;
+    padding-left: 10px;
+    border-radius: 0;
+}
+.icons{
+    width: 150px;
+    height: 50px;
+    margin: 10px;
+    color: aqua;
+}
+.card{
+    margin-bottom: 20px;
+}
+.hide{
+    background-image: linear-gradient(to right,rgb(7, 7, 72),aqua );
+}
+
+.accordion-button:focus{
+    box-shadow: none;
+}
+.bgmargin{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.bgcontent{
+    background-image: url(../IMAGE/bg-2.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+
+}
+.bgcontent div{
+    padding: 10px;
+}
+.footer{
+    background-image: url(../IMAGE/bg1.jpg);
+    margin-top: 20px;
+    background-size: cover;
+}
+.formtype{
+    display: flex;
+}
+
+.accordion-button:not(.collapsed)::after{
+    background-image:url(/icons/x-lg.svg) ;
+}
+
+.accordion-button::after{
+    background-image: url(/icons/plus-lg.svg);
+}
+.signup{
+    width: 155px;
+    padding: 10px;
+    border-radius: 0;
+}
+.input-group{
+    flex-wrap: nowrap !important;
+    border-radius: 0 !important;
+}
+.email{
+    border-radius: 0;
+}
+.email button{
+    border-radius: 0;
+}
+@media (max-width:768px) {
+    .pic{
+margin: auto;
+width: 100%;
+    }
+    
+}
+@media (max-width:480px)  {
+    .card{
+        width: 100%;
+        justify-content: center;
+    }
+    .formtype{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+    }
+    .formtype div{
+        padding: 10px;
+    }
+
+    input{
+        width: 100% !important;
+    }
+    .but{
+        margin: auto;
+        padding-top: 10px;
+    }
+    .cont{
+        text-align: center;
+        margin-bottom: 0 !important;
+    }
+    .information{
+        width: 100%;
+        text-align: center;
+    }
+    .signup{
+            width: 138px;
+    margin: auto;
+    margin-top: 10px;
+    }
+    .pic{
+      justify-content: center;
+    }
+    
+    .picture{
+        justify-content: center;
+    }
+    .input-group{
+        width: 50% !important;
+        text-align: center;
+        justify-content: center;
+    }
+    .information div{
+        padding-bottom: 10px;
+    }
+}
+    
+    
+
